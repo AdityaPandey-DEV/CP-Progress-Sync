@@ -1,32 +1,26 @@
 {
-  "name": "competitive-programming",
-  "version": "1.0.0",
+  "name": "cp-revision",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "data": "node scripts/build-data.mjs",
+    "dev": "node scripts/build-data.mjs && next dev",
+    "build": "node scripts/build-data.mjs && next build && node scripts/build-sw.mjs",
+    "start": "npx serve out",
+    "tags": "node scripts/fetch-tags.mjs",
+    "drafts": "node scripts/draft-explanations.mjs",
+    "import-notes": "node scripts/import-notes.mjs",
+    "test": "node --test scripts/test/*.test.mjs"
   },
   "dependencies": {
-    "@google/genai": "^2.30.0",
-    "clsx": "^2.1.1",
-    "groq-sdk": "^1.6.0",
-    "lucide-react": "^1.59.0",
-    "mongoose": "^9.11.2",
-    "next": "16.4.2",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "tailwind-merge": "^3.7.0"
+    "next": "^15.5.31",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.2",
-    "tailwindcss": "^4",
-    "typescript": "^5"
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.0"
   }
 }

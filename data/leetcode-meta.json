@@ -1,0 +1,5754 @@
+{
+ "3sum": {
+  "number": 15,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting"
+  ]
+ },
+ "3sum-closest": {
+  "number": 16,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting"
+  ]
+ },
+ "4sum": {
+  "number": 18,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting"
+  ]
+ },
+ "add-binary": {
+  "number": 67,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String",
+   "Bit Manipulation",
+   "Simulation"
+  ]
+ },
+ "add-two-numbers": {
+  "number": 2,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Math",
+   "Recursion"
+  ]
+ },
+ "adjacent-increasing-subarrays-detection-i": {
+  "number": 3349,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "adjacent-increasing-subarrays-detection-ii": {
+  "number": 3350,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "angle-between-hands-of-a-clock": {
+  "number": 1344,
+  "difficulty": "Medium",
+  "tags": [
+   "Math"
+  ]
+ },
+ "apple-redistribution-into-boxes": {
+  "number": 3074,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "apply-operations-on-array-to-maximize-sum-of-squares": {
+  "number": 2897,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Greedy",
+   "Bit Manipulation"
+  ]
+ },
+ "article-views-i": {
+  "number": 1148,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "assign-cookies": {
+  "number": 455,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting",
+   "Quicksort"
+  ]
+ },
+ "average-selling-price": {
+  "number": 1251,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "average-time-of-process-per-machine": {
+  "number": 1661,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "balance-a-binary-search-tree": {
+  "number": 1382,
+  "difficulty": "Medium",
+  "tags": [
+   "Divide and Conquer",
+   "Greedy",
+   "Tree",
+   "Depth-First Search",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ "balanced-binary-tree": {
+  "number": 110,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "basic-calculator-ii": {
+  "number": 227,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String",
+   "Stack"
+  ]
+ },
+ "best-time-to-buy-and-sell-stock": {
+  "number": 121,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "best-time-to-buy-and-sell-stock-ii": {
+  "number": 122,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ "best-time-to-buy-and-sell-stock-with-transaction-fee": {
+  "number": 714,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ "big-countries": {
+  "number": 595,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "biggest-single-number": {
+  "number": 619,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "binary-gap": {
+  "number": 868,
+  "difficulty": "Easy",
+  "tags": [
+   "Bit Manipulation"
+  ]
+ },
+ "binary-number-with-alternating-bits": {
+  "number": 693,
+  "difficulty": "Easy",
+  "tags": [
+   "Bit Manipulation"
+  ]
+ },
+ "binary-search": {
+  "number": 704,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "binary-subarrays-with-sum": {
+  "number": 930,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ "binary-tree-inorder-traversal": {
+  "number": 94,
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "binary-tree-level-order-traversal": {
+  "number": 102,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "binary-tree-maximum-path-sum": {
+  "number": 124,
+  "difficulty": "Hard",
+  "tags": [
+   "Dynamic Programming",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree",
+   "DP on Trees"
+  ]
+ },
+ "binary-tree-preorder-traversal": {
+  "number": 144,
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "binary-tree-right-side-view": {
+  "number": 199,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "binary-tree-zigzag-level-order-traversal": {
+  "number": 103,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "binary-watch": {
+  "number": 401,
+  "difficulty": "Easy",
+  "tags": [
+   "Backtracking",
+   "Bit Manipulation"
+  ]
+ },
+ "block-placement-queries": {
+  "number": 3161,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Ordered Set"
+  ]
+ },
+ "boats-to-save-people": {
+  "number": 881,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting",
+   "Timsort"
+  ]
+ },
+ "build-an-array-with-stack-operations": {
+  "number": 1441,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Simulation"
+  ]
+ },
+ "burst-balloons": {
+  "number": 312,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "calculate-money-in-leetcode-bank": {
+  "number": 1716,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "candy": {
+  "number": 135,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "car-fleet": {
+  "number": 853,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Sorting",
+   "Monotonic Stack"
+  ]
+ },
+ "car-pooling": {
+  "number": 1094,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Simulation",
+   "Prefix Sum"
+  ]
+ },
+ "champagne-tower": {
+  "number": 799,
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming"
+  ]
+ },
+ "check-digitorial-permutation": {
+  "number": 3848,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Counting"
+  ]
+ },
+ "check-divisibility-by-digit-sum-and-product": {
+  "number": 3622,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "check-if-a-string-contains-all-binary-codes-of-size-k": {
+  "number": 1461,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Bit Manipulation",
+   "Rolling Hash",
+   "Hash Function",
+   "Directed Acyclic Graph"
+  ]
+ },
+ "check-if-array-is-good": {
+  "number": 2784,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ "check-if-array-is-sorted-and-rotated": {
+  "number": 1752,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "check-if-binary-string-has-at-most-one-segment-of-ones": {
+  "number": 1784,
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
+ },
+ "check-if-digits-are-equal-in-string-after-operations-i": {
+  "number": 3461,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "String",
+   "Simulation",
+   "Combinatorics",
+   "Number Theory"
+  ]
+ },
+ "check-if-strings-can-be-made-equal-with-operations-i": {
+  "number": 2839,
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
+ },
+ "check-if-strings-can-be-made-equal-with-operations-ii": {
+  "number": 2840,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ "check-if-there-is-a-valid-parentheses-string-path": {
+  "number": 2267,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix",
+   "Bracket Sequences"
+  ]
+ },
+ "check-if-there-is-a-valid-path-in-a-grid": {
+  "number": 1391,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Matrix"
+  ]
+ },
+ "cinema-seat-allocation": {
+  "number": 1386,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Greedy",
+   "Bit Manipulation"
+  ]
+ },
+ "classes-with-at-least-5-students": {
+  "number": 596,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "climbing-stairs": {
+  "number": 70,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Memoization"
+  ]
+ },
+ "clone-graph": {
+  "number": 133,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory"
+  ]
+ },
+ "closest-equal-element-queries": {
+  "number": 3488,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Binary Search"
+  ]
+ },
+ "coin-change": {
+  "number": 322,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Breadth-First Search",
+   "Knapsack Problem",
+   "Complete Knapsack"
+  ]
+ },
+ "coin-change-ii": {
+  "number": 518,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Knapsack Problem",
+   "Complete Knapsack"
+  ]
+ },
+ "combination-sum": {
+  "number": 39,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
+ },
+ "combination-sum-ii": {
+  "number": 40,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
+ },
+ "combine-two-tables": {
+  "number": 175,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "complement-of-base-10-integer": {
+  "number": 1009,
+  "difficulty": "Easy",
+  "tags": [
+   "Bit Manipulation"
+  ]
+ },
+ "compute-alternating-sum": {
+  "number": 3701,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ "concatenate-non-zero-digits-and-multiply-by-sum-i": {
+  "number": 3754,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "concatenate-non-zero-digits-and-multiply-by-sum-ii": {
+  "number": 3756,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String",
+   "Prefix Sum"
+  ]
+ },
+ "concatenation-of-array": {
+  "number": 1929,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ "concatenation-of-consecutive-binary-numbers": {
+  "number": 1680,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Bit Manipulation",
+   "Simulation"
+  ]
+ },
+ "construct-binary-tree-from-preorder-and-inorder-traversal": {
+  "number": 105,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Tree",
+   "Binary Tree"
+  ]
+ },
+ "construct-product-matrix": {
+  "number": 2906,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "construct-the-minimum-bitwise-array-i": {
+  "number": 3314,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ "construct-the-minimum-bitwise-array-ii": {
+  "number": 3315,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ "construct-uniform-parity-array-i": {
+  "number": 3875,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ "construct-uniform-parity-array-ii": {
+  "number": 3876,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ "container-with-most-water": {
+  "number": 11,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy"
+  ]
+ },
+ "contains-duplicate": {
+  "number": 217,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ "contains-duplicate-ii": {
+  "number": 219,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window"
+  ]
+ },
+ "convert-integer-to-the-sum-of-two-no-zero-integers": {
+  "number": 1317,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "copy-list-with-random-pointer": {
+  "number": 138,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Linked List"
+  ]
+ },
+ "corporate-flight-bookings": {
+  "number": 1109,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "count-and-say": {
+  "number": 38,
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
+ },
+ "count-binary-substrings": {
+  "number": 696,
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ "count-commas-in-range": {
+  "number": 3870,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "count-commas-in-range-ii": {
+  "number": 3871,
+  "difficulty": "Medium",
+  "tags": [
+   "Math"
+  ]
+ },
+ "count-good-nodes-in-binary-tree": {
+  "number": 1448,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "count-negative-numbers-in-a-sorted-matrix": {
+  "number": 1351,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix"
+  ]
+ },
+ "count-nodes-equal-to-average-of-subtree": {
+  "number": 2265,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "count-odd-numbers-in-an-interval-range": {
+  "number": 1523,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "count-of-interesting-subarrays": {
+  "number": 2845,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Prefix Sum"
+  ]
+ },
+ "count-of-smaller-numbers-after-self": {
+  "number": 315,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Merge Sort",
+   "Ordered Set",
+   "Treap"
+  ]
+ },
+ "count-operations-to-obtain-zero": {
+  "number": 2169,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Simulation"
+  ]
+ },
+ "count-primes": {
+  "number": 204,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Enumeration",
+   "Number Theory",
+   "Primality Test",
+   "Sieve Theory",
+   "Prime Number Sieve"
+  ]
+ },
+ "count-subarrays-of-length-three-with-a-condition": {
+  "number": 3392,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "count-subarrays-with-even-odd-ratio-i": {
+  "number": 4011,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Merge Sort",
+   "Prefix Sum"
+  ]
+ },
+ "count-subarrays-with-majority-element-i": {
+  "number": 3737,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Segment Tree",
+   "Merge Sort",
+   "Counting",
+   "Prefix Sum"
+  ]
+ },
+ "count-subarrays-with-majority-element-ii": {
+  "number": 3739,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Segment Tree",
+   "Merge Sort",
+   "Prefix Sum"
+  ]
+ },
+ "count-submatrices-with-equal-frequency-of-x-and-y": {
+  "number": 3212,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "count-submatrices-with-top-left-element-and-sum-less-than-k": {
+  "number": 3070,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "count-the-number-of-complete-components": {
+  "number": 2685,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory"
+  ]
+ },
+ "count-the-number-of-fair-pairs": {
+  "number": 2563,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
+ },
+ "count-the-number-of-special-characters-i": {
+  "number": 3120,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
+ },
+ "count-the-number-of-special-characters-ii": {
+  "number": 3121,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
+ },
+ "count-unguarded-cells-in-the-grid": {
+  "number": 2257,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ "counter": {
+  "number": 2620,
+  "difficulty": "Easy",
+  "tags": []
+ },
+ "counter-ii": {
+  "number": 2665,
+  "difficulty": "Easy",
+  "tags": []
+ },
+ "counting-bits": {
+  "number": 338,
+  "difficulty": "Easy",
+  "tags": [
+   "Dynamic Programming",
+   "Bit Manipulation"
+  ]
+ },
+ "coupon-code-validator": {
+  "number": 3606,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ "course-schedule": {
+  "number": 207,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory",
+   "Topological Sort",
+   "Directed Acyclic Graph"
+  ]
+ },
+ "create-binary-tree-from-descriptions": {
+  "number": 2196,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Tree",
+   "Binary Tree"
+  ]
+ },
+ "create-hello-world-function": {
+  "number": 2667,
+  "difficulty": "Easy",
+  "tags": []
+ },
+ "create-maximum-number": {
+  "number": 321,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ "customer-who-visited-but-did-not-make-any-transactions": {
+  "number": 1581,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "customers-who-bought-all-products": {
+  "number": 1045,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "cyclically-rotating-a-grid": {
+  "number": 1914,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ "daily-temperatures": {
+  "number": 739,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Monotonic Stack"
+  ]
+ },
+ "decode-string": {
+  "number": 394,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Recursion"
+  ]
+ },
+ "decode-the-slanted-ciphertext": {
+  "number": 2075,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Simulation"
+  ]
+ },
+ "decode-ways": {
+  "number": 91,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "decrease-elements-to-make-array-zigzag": {
+  "number": 1144,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "delete-columns-to-make-sorted": {
+  "number": 944,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Longest Increasing Subsequence"
+  ]
+ },
+ "delete-columns-to-make-sorted-ii": {
+  "number": 955,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Greedy"
+  ]
+ },
+ "delete-columns-to-make-sorted-iii": {
+  "number": 960,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "delete-node-in-a-linked-list": {
+  "number": 237,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List"
+  ]
+ },
+ "delete-nodes-from-linked-list-present-in-array": {
+  "number": 3217,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Linked List"
+  ]
+ },
+ "delete-the-middle-node-of-a-linked-list": {
+  "number": 2095,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
+ },
+ "describe-the-painting": {
+  "number": 1943,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Prefix Sum"
+  ]
+ },
+ "design-add-and-search-words-data-structure": {
+  "number": 211,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Depth-First Search",
+   "Design",
+   "Trie"
+  ]
+ },
+ "destroying-asteroids": {
+  "number": 2126,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "detect-cycles-in-2d-grid": {
+  "number": 1559,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Matrix"
+  ]
+ },
+ "determine-whether-matrix-can-be-obtained-by-rotation": {
+  "number": 1886,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Matrix"
+  ]
+ },
+ "diameter-of-binary-tree": {
+  "number": 543,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree",
+   "DP on Trees"
+  ]
+ },
+ "distinct-subsequences": {
+  "number": 115,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "distinct-subsequences-ii": {
+  "number": 940,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "distribute-elements-into-two-arrays-i": {
+  "number": 3069,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Simulation"
+  ]
+ },
+ "divide-an-array-into-subarrays-with-minimum-cost-i": {
+  "number": 3010,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Enumeration"
+  ]
+ },
+ "divide-an-array-into-subarrays-with-minimum-cost-ii": {
+  "number": 3013,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "earliest-finish-time-for-land-and-water-rides-i": {
+  "number": 3633,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "edit-distance": {
+  "number": 72,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "employee-bonus": {
+  "number": 577,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "equal-sum-grid-partition-i": {
+  "number": 3546,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Enumeration",
+   "Prefix Sum"
+  ]
+ },
+ "equal-sum-grid-partition-ii": {
+  "number": 3548,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Matrix",
+   "Enumeration",
+   "Prefix Sum"
+  ]
+ },
+ "evaluate-division": {
+  "number": 399,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory",
+   "Shortest Path",
+   "Bellman–Ford Algorithm",
+   "Floyd–Warshall Algorithm"
+  ]
+ },
+ "evaluate-reverse-polish-notation": {
+  "number": 150,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Stack"
+  ]
+ },
+ "evaluate-the-bracket-pairs-of-a-string": {
+  "number": 1807,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String"
+  ]
+ },
+ "fancy-sequence": {
+  "number": 1622,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Design",
+   "Segment Tree",
+   "Number Theory",
+   "Fermat's Little Theorem"
+  ]
+ },
+ "fibonacci-number": {
+  "number": 509,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Recursion",
+   "Memoization"
+  ]
+ },
+ "filling-bookcase-shelves": {
+  "number": 1105,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "filter-elements-from-array": {
+  "number": 2634,
+  "difficulty": "Easy",
+  "tags": []
+ },
+ "final-value-of-variable-after-performing-operations": {
+  "number": 2011,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Simulation"
+  ]
+ },
+ "find-a-safe-walk-through-a-grid": {
+  "number": 3286,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Breadth-First Search",
+   "Graph Theory",
+   "Heap (Priority Queue)",
+   "Matrix",
+   "Shortest Path"
+  ]
+ },
+ "find-all-possible-stable-binary-arrays-i": {
+  "number": 3129,
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming",
+   "Prefix Sum"
+  ]
+ },
+ "find-all-possible-stable-binary-arrays-ii": {
+  "number": 3130,
+  "difficulty": "Hard",
+  "tags": [
+   "Dynamic Programming",
+   "Prefix Sum"
+  ]
+ },
+ "find-building-where-alice-and-bob-can-meet": {
+  "number": 2940,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Stack",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Heap (Priority Queue)",
+   "Monotonic Stack"
+  ]
+ },
+ "find-customer-referee": {
+  "number": 584,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "find-followers-count": {
+  "number": 1729,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "find-greatest-common-divisor-of-array": {
+  "number": 1979,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Number Theory",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor"
+  ]
+ },
+ "find-k-closest-elements": {
+  "number": 658,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "find-kth-bit-in-nth-binary-string": {
+  "number": 1545,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Recursion",
+   "Simulation"
+  ]
+ },
+ "find-median-from-data-stream": {
+  "number": 295,
+  "difficulty": "Hard",
+  "tags": [
+   "Two Pointers",
+   "Design",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Data Stream"
+  ]
+ },
+ "find-minimum-in-rotated-sorted-array": {
+  "number": 153,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "find-minimum-in-rotated-sorted-array-ii": {
+  "number": 154,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "find-missing-elements": {
+  "number": 3731,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ "find-resultant-array-after-removing-anagrams": {
+  "number": 2273,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ "find-smallest-letter-greater-than-target": {
+  "number": 744,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "find-target-indices-after-sorting-array": {
+  "number": 2089,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sorting"
+  ]
+ },
+ "find-the-distance-value-between-two-arrays": {
+  "number": 1385,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
+ },
+ "find-the-duplicate-number": {
+  "number": 287,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Bit Manipulation",
+   "Pigeonhole Principle",
+   "Floyd's Cycle Finding Algorithm"
+  ]
+ },
+ "find-the-highest-altitude": {
+  "number": 1732,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "find-the-index-of-the-first-occurrence-in-a-string": {
+  "number": 28,
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "String Matching",
+   "Z Algorithm",
+   "Knuth–Morris–Pratt Algorithm",
+   "Boyer–Moore String-Search Algorithm"
+  ]
+ },
+ "find-the-largest-almost-missing-integer": {
+  "number": 3471,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ "find-the-largest-area-of-square-inside-two-rectangles": {
+  "number": 3047,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Geometry"
+  ]
+ },
+ "find-the-length-of-the-longest-common-prefix": {
+  "number": 3043,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Trie"
+  ]
+ },
+ "find-the-lexicographically-smallest-valid-sequence": {
+  "number": 3302,
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ "find-the-maximum-achievable-number": {
+  "number": 2769,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "find-the-minimum-amount-of-time-to-brew-potions": {
+  "number": 3494,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Simulation",
+   "Prefix Sum"
+  ]
+ },
+ "find-the-minimum-and-maximum-number-of-nodes-between-critical-points": {
+  "number": 2058,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List"
+  ]
+ },
+ "find-the-n-th-value-after-k-seconds": {
+  "number": 3179,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Simulation",
+   "Combinatorics",
+   "Prefix Sum"
+  ]
+ },
+ "find-the-number-of-subsequences-with-equal-gcd": {
+  "number": 3336,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Number Theory",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor"
+  ]
+ },
+ "find-the-prefix-common-array-of-two-arrays": {
+  "number": 2657,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Bit Manipulation"
+  ]
+ },
+ "find-the-safest-path-in-a-grid": {
+  "number": 2812,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Heap (Priority Queue)",
+   "Matrix"
+  ]
+ },
+ "find-the-score-difference-in-a-game": {
+  "number": 3847,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ "find-the-string-with-lcp": {
+  "number": 2573,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming",
+   "Greedy",
+   "Union-Find",
+   "Matrix"
+  ]
+ },
+ "find-two-non-overlapping-sub-arrays-each-with-target-sum": {
+  "number": 1477,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sliding Window"
+  ]
+ },
+ "find-unique-binary-string": {
+  "number": 1980,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Backtracking"
+  ]
+ },
+ "find-x-value-of-array-i": {
+  "number": 3524,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming"
+  ]
+ },
+ "find-x-value-of-array-ii": {
+  "number": 3525,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Segment Tree"
+  ]
+ },
+ "flip-square-submatrix-vertically": {
+  "number": 3643,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Matrix"
+  ]
+ },
+ "four-divisors": {
+  "number": 1390,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Prime Factorization",
+   "Sieve Theory"
+  ]
+ },
+ "fruits-into-baskets-ii": {
+  "number": 3477,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Segment Tree",
+   "Simulation",
+   "Ordered Set"
+  ]
+ },
+ "fruits-into-baskets-iii": {
+  "number": 3479,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Segment Tree",
+   "Ordered Set"
+  ]
+ },
+ "function-composition": {
+  "number": 2629,
+  "difficulty": "Easy",
+  "tags": []
+ },
+ "furthest-point-from-origin": {
+  "number": 2833,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Counting"
+  ]
+ },
+ "game-play-analysis-iv": {
+  "number": 550,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "gas-station": {
+  "number": 134,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "gcd-of-odd-and-even-sums": {
+  "number": 3658,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Number Theory"
+  ]
+ },
+ "generate-parentheses": {
+  "number": 22,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Backtracking",
+   "Bracket Sequences"
+  ]
+ },
+ "get-biggest-three-rhombus-sums-in-a-grid": {
+  "number": 1878,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "group-anagrams": {
+  "number": 49,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ "guess-number-higher-or-lower-ii": {
+  "number": 375,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Game Theory"
+  ]
+ },
+ "house-robber": {
+  "number": 198,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "house-robber-ii": {
+  "number": 213,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "house-robber-iii": {
+  "number": 337,
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree",
+   "DP on Trees"
+  ]
+ },
+ "how-many-numbers-are-smaller-than-the-current-number": {
+  "number": 1365,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Counting Sort"
+  ]
+ },
+ "image-overlap": {
+  "number": 835,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix"
+  ]
+ },
+ "immediate-food-delivery-ii": {
+  "number": 1174,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "implement-stack-using-queues": {
+  "number": 225,
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Design",
+   "Queue"
+  ]
+ },
+ "implement-trie-prefix-tree": {
+  "number": 208,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Design",
+   "Trie"
+  ]
+ },
+ "increment-submatrices-by-one": {
+  "number": 2536,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "insert-interval": {
+  "number": 57,
+  "difficulty": "Medium",
+  "tags": [
+   "Array"
+  ]
+ },
+ "integer-break": {
+  "number": 343,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Dynamic Programming"
+  ]
+ },
+ "interleaving-string": {
+  "number": 97,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "intersection-of-two-linked-lists": {
+  "number": 160,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Two Pointers"
+  ]
+ },
+ "invalid-tweets": {
+  "number": 1683,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "invert-binary-tree": {
+  "number": 226,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "is-graph-bipartite": {
+  "number": 785,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory",
+   "Graph Coloring",
+   "Bipartite Graph"
+  ]
+ },
+ "is-subsequence": {
+  "number": 392,
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "isomorphic-strings": {
+  "number": 205,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
+ },
+ "jump-game": {
+  "number": 55,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ "jump-game-ii": {
+  "number": 45,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ "jump-game-iii": {
+  "number": 1306,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Breadth-First Search"
+  ]
+ },
+ "jump-game-iv": {
+  "number": 1345,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Breadth-First Search"
+  ]
+ },
+ "jump-game-ix": {
+  "number": 3660,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "jump-game-v": {
+  "number": 1340,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Sorting"
+  ]
+ },
+ "k-closest-points-to-origin": {
+  "number": 973,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Divide and Conquer",
+   "Geometry",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Quickselect",
+   "K-D Tree"
+  ]
+ },
+ "keep-multiplying-found-values-by-two": {
+  "number": 2154,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Simulation"
+  ]
+ },
+ "keys-and-rooms": {
+  "number": 841,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory"
+  ]
+ },
+ "koko-eating-bananas": {
+  "number": 875,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "kth-ancestor-of-a-tree-node": {
+  "number": 1483,
+  "difficulty": "Hard",
+  "tags": [
+   "Binary Search",
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Design",
+   "Binary Lifting"
+  ]
+ },
+ "kth-largest-element-in-a-stream": {
+  "number": 703,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Design",
+   "Binary Search Tree",
+   "Heap (Priority Queue)",
+   "Binary Tree",
+   "Data Stream"
+  ]
+ },
+ "kth-largest-element-in-an-array": {
+  "number": 215,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Quickselect"
+  ]
+ },
+ "kth-smallest-amount-with-single-denomination-combination": {
+  "number": 3116,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Binary Search",
+   "Bit Manipulation",
+   "Combinatorics",
+   "Number Theory"
+  ]
+ },
+ "largest-magic-square": {
+  "number": 1895,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "largest-number": {
+  "number": 179,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "largest-perimeter-triangle": {
+  "number": 976,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Greedy",
+   "Sorting",
+   "Quicksort",
+   "Polygons"
+  ]
+ },
+ "largest-rectangle-in-histogram": {
+  "number": 84,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Stack",
+   "Monotonic Stack",
+   "Range Minimum/Maximum Query"
+  ]
+ },
+ "largest-submatrix-with-rearrangements": {
+  "number": 1727,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting",
+   "Matrix"
+  ]
+ },
+ "last-day-where-you-can-still-cross": {
+  "number": 1970,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Matrix"
+  ]
+ },
+ "last-stone-weight": {
+  "number": 1046,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "left-and-right-sum-differences": {
+  "number": 2574,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "lemonade-change": {
+  "number": 860,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "length-of-last-word": {
+  "number": 58,
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
+ },
+ "length-of-longest-subarray-with-at-most-k-frequency": {
+  "number": 2958,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window"
+  ]
+ },
+ "lexicographically-smallest-generated-string": {
+  "number": 3474,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Greedy",
+   "String Matching"
+  ]
+ },
+ "lexicographically-smallest-palindromic-permutation-greater-than-target": {
+  "number": 3734,
+  "difficulty": "Hard",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Enumeration"
+  ]
+ },
+ "lexicographically-smallest-permutation-greater-than-target": {
+  "number": 3720,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Greedy",
+   "Counting",
+   "Enumeration"
+  ]
+ },
+ "lfu-cache": {
+  "number": 460,
+  "difficulty": "Hard",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Design",
+   "Doubly-Linked List"
+  ]
+ },
+ "linked-list-cycle": {
+  "number": 141,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Two Pointers",
+   "Floyd's Cycle Finding Algorithm"
+  ]
+ },
+ "longest-balanced-subarray-i": {
+  "number": 3719,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Segment Tree",
+   "Prefix Sum"
+  ]
+ },
+ "longest-balanced-subarray-ii": {
+  "number": 3721,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Segment Tree",
+   "Prefix Sum"
+  ]
+ },
+ "longest-balanced-substring-i": {
+  "number": 3713,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Counting",
+   "Enumeration"
+  ]
+ },
+ "longest-balanced-substring-ii": {
+  "number": 3714,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Prefix Sum"
+  ]
+ },
+ "longest-common-prefix": {
+  "number": 14,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Trie"
+  ]
+ },
+ "longest-common-subsequence": {
+  "number": 1143,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Longest Common Subsequence"
+  ]
+ },
+ "longest-common-suffix-queries": {
+  "number": 3093,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Trie"
+  ]
+ },
+ "longest-consecutive-sequence": {
+  "number": 128,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Union-Find"
+  ]
+ },
+ "longest-cycle-in-a-graph": {
+  "number": 2360,
+  "difficulty": "Hard",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory",
+   "Topological Sort",
+   "Kosaraju's Algorithm",
+   "Tarjan's SCC Algorithm"
+  ]
+ },
+ "longest-increasing-subsequence": {
+  "number": 300,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Longest Increasing Subsequence"
+  ]
+ },
+ "longest-palindrome": {
+  "number": 409,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Greedy"
+  ]
+ },
+ "longest-palindromic-subsequence": {
+  "number": 516,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "longest-palindromic-subsequence-after-at-most-k-operations": {
+  "number": 3472,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "longest-palindromic-substring": {
+  "number": 5,
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming",
+   "Manacher"
+  ]
+ },
+ "longest-path-with-different-adjacent-characters": {
+  "number": 2246,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Tree",
+   "Depth-First Search",
+   "Graph Theory",
+   "Topological Sort"
+  ]
+ },
+ "longest-repeating-character-replacement": {
+  "number": 424,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "longest-strictly-increasing-or-strictly-decreasing-subarray": {
+  "number": 3105,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "longest-subarray-of-1s-after-deleting-one-element": {
+  "number": 1493,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Sliding Window"
+  ]
+ },
+ "longest-subsequence-with-non-zero-bitwise-xor": {
+  "number": 3702,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ "longest-substring-of-one-repeating-character": {
+  "number": 2213,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Segment Tree",
+   "Ordered Set"
+  ]
+ },
+ "longest-substring-without-repeating-characters": {
+  "number": 3,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "longest-valid-parentheses": {
+  "number": 32,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Stack",
+   "Bracket Sequences"
+  ]
+ },
+ "lowest-common-ancestor-of-a-binary-search-tree": {
+  "number": 235,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Search Tree",
+   "Binary Tree",
+   "Binary Lifting",
+   "Lowest Common Ancestor"
+  ]
+ },
+ "lru-cache": {
+  "number": 146,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Design",
+   "Doubly-Linked List"
+  ]
+ },
+ "majority-element": {
+  "number": 169,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Sorting",
+   "Counting",
+   "Boyer–Moore Majority Vote Algorithm"
+  ]
+ },
+ "majority-element-ii": {
+  "number": 229,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Counting",
+   "Boyer–Moore Majority Vote Algorithm"
+  ]
+ },
+ "make-array-elements-equal-to-zero": {
+  "number": 3354,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation",
+   "Prefix Sum"
+  ]
+ },
+ "make-lexicographically-smallest-array-by-swapping-elements": {
+  "number": 2948,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Union-Find",
+   "Sorting"
+  ]
+ },
+ "managers-with-at-least-5-direct-reports": {
+  "number": 570,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "matchsticks-to-square": {
+  "number": 473,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Backtracking",
+   "Bit Manipulation",
+   "Bitmask"
+  ]
+ },
+ "matrix-similarity-after-cyclic-shifts": {
+  "number": 2946,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ "max-consecutive-ones": {
+  "number": 485,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "max-consecutive-ones-iii": {
+  "number": 1004,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ "max-dot-product-of-two-subsequences": {
+  "number": 1458,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Longest Common Subsequence"
+  ]
+ },
+ "maximal-rectangle": {
+  "number": 85,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Stack",
+   "Matrix",
+   "Monotonic Stack"
+  ]
+ },
+ "maximal-square": {
+  "number": 221,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "maximize-active-section-with-trade-i": {
+  "number": 3499,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Enumeration"
+  ]
+ },
+ "maximize-active-section-with-trade-ii": {
+  "number": 3501,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Binary Search",
+   "Segment Tree"
+  ]
+ },
+ "maximize-area-of-square-hole-in-grid": {
+  "number": 2943,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting"
+  ]
+ },
+ "maximize-happiness-of-selected-children": {
+  "number": 3075,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "maximize-spanning-tree-stability-with-upgrades": {
+  "number": 3600,
+  "difficulty": "Hard",
+  "tags": [
+   "Binary Search",
+   "Greedy",
+   "Union-Find",
+   "Graph Theory",
+   "Minimum Spanning Tree"
+  ]
+ },
+ "maximize-the-distance-between-points-on-a-square": {
+  "number": 3464,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Binary Search",
+   "Geometry",
+   "Sorting"
+  ]
+ },
+ "maximum-amount-of-money-robot-can-earn": {
+  "number": 3418,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "maximum-area-of-two-non-overlapping-square-submatrices": {
+  "number": 4016,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "maximum-average-subarray-i": {
+  "number": 643,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sliding Window"
+  ]
+ },
+ "maximum-building-height": {
+  "number": 1840,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Sorting"
+  ]
+ },
+ "maximum-depth-of-binary-tree": {
+  "number": 104,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "maximum-distance-between-a-pair-of-values": {
+  "number": 1855,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search"
+  ]
+ },
+ "maximum-element-after-decreasing-and-rearranging": {
+  "number": 1846,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "maximum-frequency-of-an-element-after-performing-operations-i": {
+  "number": 3346,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting",
+   "Prefix Sum"
+  ]
+ },
+ "maximum-frequency-of-an-element-after-performing-operations-ii": {
+  "number": 3347,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting",
+   "Prefix Sum"
+  ]
+ },
+ "maximum-ice-cream-bars": {
+  "number": 1833,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting",
+   "Counting Sort"
+  ]
+ },
+ "maximum-k-to-sort-a-permutation": {
+  "number": 3644,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ "maximum-length-of-repeated-subarray": {
+  "number": 718,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sliding Window",
+   "Rolling Hash",
+   "Hash Function"
+  ]
+ },
+ "maximum-length-substring-with-two-occurrences": {
+  "number": 3090,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "maximum-matrix-sum": {
+  "number": 1975,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Matrix"
+  ]
+ },
+ "maximum-nesting-depth-of-the-parentheses": {
+  "number": 1614,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
+ },
+ "maximum-nesting-depth-of-two-valid-parentheses-strings": {
+  "number": 1111,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
+ },
+ "maximum-non-negative-product-in-a-matrix": {
+  "number": 1594,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "maximum-number-of-balloons": {
+  "number": 1189,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Counting"
+  ]
+ },
+ "maximum-number-of-distinct-elements-after-operations": {
+  "number": 3397,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "maximum-number-of-jumps-to-reach-the-last-index": {
+  "number": 2770,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "maximum-number-of-non-overlapping-palindrome-substrings": {
+  "number": 2472,
+  "difficulty": "Hard",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ "maximum-path-score-in-a-grid": {
+  "number": 3742,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "maximum-product-of-splitted-binary-tree": {
+  "number": 1339,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "maximum-product-of-three-numbers": {
+  "number": 628,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Sorting"
+  ]
+ },
+ "maximum-product-of-two-digits": {
+  "number": 3536,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Sorting"
+  ]
+ },
+ "maximum-product-of-two-elements-in-an-array": {
+  "number": 1464,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "maximum-product-subarray": {
+  "number": 152,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "maximum-score-from-grid-operations": {
+  "number": 3225,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "maximum-score-from-removing-substrings": {
+  "number": 1717,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy"
+  ]
+ },
+ "maximum-score-of-non-overlapping-intervals": {
+  "number": 3414,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sorting"
+  ]
+ },
+ "maximum-segment-sum-after-removals": {
+  "number": 2382,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Union-Find",
+   "Prefix Sum",
+   "Ordered Set"
+  ]
+ },
+ "maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold": {
+  "number": 1292,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ "maximum-square-area-by-removing-fences-from-a-field": {
+  "number": 2975,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Enumeration"
+  ]
+ },
+ "maximum-subarray": {
+  "number": 53,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Dynamic Programming"
+  ]
+ },
+ "maximum-substrings-with-distinct-start": {
+  "number": 3760,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
+ },
+ "maximum-sum-circular-subarray": {
+  "number": 918,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Dynamic Programming",
+   "Queue",
+   "Monotonic Queue"
+  ]
+ },
+ "maximum-sum-obtained-of-any-permutation": {
+  "number": 1589,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting",
+   "Prefix Sum"
+  ]
+ },
+ "maximum-total-damage-with-spell-casting": {
+  "number": 3186,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Two Pointers",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sorting",
+   "Counting"
+  ]
+ },
+ "maximum-total-subarray-value-i": {
+  "number": 3689,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "maximum-total-subarray-value-ii": {
+  "number": 3691,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Segment Tree",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "maximum-twin-sum-of-a-linked-list": {
+  "number": 2130,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers",
+   "Stack"
+  ]
+ },
+ "maximum-units-on-a-truck": {
+  "number": 1710,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "maximum-walls-destroyed-by-robots": {
+  "number": 3661,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sorting"
+  ]
+ },
+ "maximum-xor-of-two-numbers-in-an-array": {
+  "number": 421,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Bit Manipulation",
+   "Trie"
+  ]
+ },
+ "median-of-two-sorted-arrays": {
+  "number": 4,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer"
+  ]
+ },
+ "meeting-rooms-iii": {
+  "number": 2402,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Simulation"
+  ]
+ },
+ "merge-intervals": {
+  "number": 56,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Quicksort"
+  ]
+ },
+ "merge-k-sorted-lists": {
+  "number": 23,
+  "difficulty": "Hard",
+  "tags": [
+   "Linked List",
+   "Divide and Conquer",
+   "Heap (Priority Queue)",
+   "Merge Sort",
+   "Tournament Sort"
+  ]
+ },
+ "merge-sorted-array": {
+  "number": 88,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting"
+  ]
+ },
+ "merge-two-sorted-lists": {
+  "number": 21,
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
+ },
+ "middle-of-the-linked-list": {
+  "number": 876,
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
+ },
+ "min-cost-climbing-stairs": {
+  "number": 746,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "min-stack": {
+  "number": 155,
+  "difficulty": "Medium",
+  "tags": [
+   "Stack",
+   "Design"
+  ]
+ },
+ "minimize-hamming-distance-after-swap-operations": {
+  "number": 1722,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Union-Find"
+  ]
+ },
+ "minimize-maximum-pair-sum-in-array": {
+  "number": 1877,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "minimum-absolute-difference": {
+  "number": 1200,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting"
+  ]
+ },
+ "minimum-absolute-difference-in-sliding-submatrix": {
+  "number": 3567,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Matrix"
+  ]
+ },
+ "minimum-absolute-distance-between-mirror-pairs": {
+  "number": 3761,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math"
+  ]
+ },
+ "minimum-add-to-make-parentheses-valid": {
+  "number": 921,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy",
+   "Bracket Sequences"
+  ]
+ },
+ "minimum-ascii-delete-sum-for-two-strings": {
+  "number": 712,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Longest Common Subsequence"
+  ]
+ },
+ "minimum-changes-to-make-alternating-binary-string": {
+  "number": 1758,
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
+ },
+ "minimum-common-value": {
+  "number": 2540,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Two Pointers",
+   "Binary Search"
+  ]
+ },
+ "minimum-cost-of-buying-candies-with-discount": {
+  "number": 2144,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "minimum-cost-path-with-edge-reversals": {
+  "number": 3650,
+  "difficulty": "Medium",
+  "tags": [
+   "Graph Theory",
+   "Heap (Priority Queue)",
+   "Shortest Path"
+  ]
+ },
+ "minimum-cost-path-with-teleportations": {
+  "number": 3651,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "minimum-cost-to-convert-string-i": {
+  "number": 2976,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Graph Theory",
+   "Shortest Path"
+  ]
+ },
+ "minimum-cost-to-convert-string-ii": {
+  "number": 2977,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming",
+   "Graph Theory",
+   "Trie",
+   "Shortest Path"
+  ]
+ },
+ "minimum-cost-to-cut-a-stick": {
+  "number": 1547,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Sorting"
+  ]
+ },
+ "minimum-deletions-to-make-string-balanced": {
+  "number": 1653,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Stack"
+  ]
+ },
+ "minimum-depth-of-binary-tree": {
+  "number": 111,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "minimum-difference-between-highest-and-lowest-of-k-scores": {
+  "number": 1984,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sliding Window",
+   "Sorting"
+  ]
+ },
+ "minimum-distance-between-three-equal-elements-ii": {
+  "number": 3741,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ "minimum-distance-to-the-target-element": {
+  "number": 1848,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "minimum-distance-to-type-a-word-using-two-fingers": {
+  "number": 1320,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "minimum-initial-energy-to-finish-tasks": {
+  "number": 1665,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "minimum-insertions-to-balance-a-parentheses-string": {
+  "number": 1541,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy",
+   "Bracket Sequences"
+  ]
+ },
+ "minimum-jumps-to-reach-end-via-prime-teleportation": {
+  "number": 3629,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Breadth-First Search",
+   "Number Theory"
+  ]
+ },
+ "minimum-moves-to-clean-the-classroom": {
+  "number": 3568,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Bit Manipulation",
+   "Breadth-First Search",
+   "Matrix"
+  ]
+ },
+ "minimum-moves-to-reach-target-score": {
+  "number": 2139,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Greedy"
+  ]
+ },
+ "minimum-number-of-changes-to-make-binary-string-beautiful": {
+  "number": 2914,
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
+ },
+ "minimum-number-of-flips-to-make-the-binary-string-alternating": {
+  "number": 1888,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Sliding Window"
+  ]
+ },
+ "minimum-number-of-operations-to-make-all-array-elements-equal-to-1": {
+  "number": 2654,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Number Theory",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor"
+  ]
+ },
+ "minimum-number-of-pushes-to-type-word-i": {
+  "number": 3014,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "String",
+   "Greedy"
+  ]
+ },
+ "minimum-number-of-pushes-to-type-word-ii": {
+  "number": 3016,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Greedy",
+   "Sorting",
+   "Counting"
+  ]
+ },
+ "minimum-number-of-seconds-to-make-mountain-height-zero": {
+  "number": 3296,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Binary Search",
+   "Greedy",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "minimum-one-bit-operations-to-make-integers-zero": {
+  "number": 1611,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Recursion",
+   "Memoization"
+  ]
+ },
+ "minimum-operations-to-equalize-binary-string": {
+  "number": 3666,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "String",
+   "Breadth-First Search",
+   "Union-Find",
+   "Ordered Set"
+  ]
+ },
+ "minimum-operations-to-make-a-uni-value-grid": {
+  "number": 2033,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Sorting",
+   "Matrix"
+  ]
+ },
+ "minimum-operations-to-make-array-sum-divisible-by-k": {
+  "number": 3512,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ "minimum-operations-to-reduce-x-to-zero": {
+  "number": 1658,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ "minimum-pair-removal-to-sort-array-i": {
+  "number": 3507,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Linked List",
+   "Heap (Priority Queue)",
+   "Simulation",
+   "Doubly-Linked List",
+   "Ordered Set"
+  ]
+ },
+ "minimum-pair-removal-to-sort-array-ii": {
+  "number": 3510,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Linked List",
+   "Heap (Priority Queue)",
+   "Simulation",
+   "Doubly-Linked List",
+   "Ordered Set"
+  ]
+ },
+ "minimum-path-sum": {
+  "number": 64,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "minimum-penalty-for-a-shop": {
+  "number": 2483,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Prefix Sum"
+  ]
+ },
+ "minimum-removals-to-balance-array": {
+  "number": 3634,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting"
+  ]
+ },
+ "minimum-replacements-to-sort-the-array": {
+  "number": 2366,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Greedy"
+  ]
+ },
+ "minimum-score-of-a-path-between-two-cities": {
+  "number": 2492,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory"
+  ]
+ },
+ "minimum-size-subarray-sum": {
+  "number": 209,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ "minimum-sum-of-squared-difference": {
+  "number": 2333,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Greedy",
+   "Sorting",
+   "Heap (Priority Queue)"
+  ]
+ },
+ "minimum-swaps-to-arrange-a-binary-grid": {
+  "number": 1536,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Matrix"
+  ]
+ },
+ "minimum-swaps-to-sort-by-digit-sum": {
+  "number": 3551,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ "minimum-time-visiting-all-points": {
+  "number": 1266,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Geometry"
+  ]
+ },
+ "minimum-total-distance-traveled": {
+  "number": 2463,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Sorting"
+  ]
+ },
+ "minimum-window-substring": {
+  "number": 76,
+  "difficulty": "Hard",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "mirror-distance-of-an-integer": {
+  "number": 3783,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "missing-number": {
+  "number": 268,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Binary Search",
+   "Bit Manipulation",
+   "Sorting"
+  ]
+ },
+ "monthly-transactions-i": {
+  "number": 1193,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "my-calendar-ii": {
+  "number": 731,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Design",
+   "Segment Tree",
+   "Prefix Sum",
+   "Ordered Set"
+  ]
+ },
+ "my-calendar-iii": {
+  "number": 732,
+  "difficulty": "Hard",
+  "tags": [
+   "Binary Search",
+   "Design",
+   "Segment Tree",
+   "Prefix Sum",
+   "Ordered Set"
+  ]
+ },
+ "n-queens": {
+  "number": 51,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Backtracking",
+   "Algorithm X"
+  ]
+ },
+ "n-repeated-element-in-size-2n-array": {
+  "number": 961,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Pigeonhole Principle"
+  ]
+ },
+ "network-recovery-pathways": {
+  "number": 3620,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Graph Theory",
+   "Topological Sort",
+   "Heap (Priority Queue)",
+   "Shortest Path"
+  ]
+ },
+ "next-greater-element-i": {
+  "number": 496,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Stack",
+   "Monotonic Stack"
+  ]
+ },
+ "next-greater-element-ii": {
+  "number": 503,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Monotonic Stack"
+  ]
+ },
+ "next-greater-numerically-balanced-number": {
+  "number": 2048,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "Backtracking",
+   "Counting",
+   "Enumeration"
+  ]
+ },
+ "next-permutation": {
+  "number": 31,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ "non-overlapping-intervals": {
+  "number": 435,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ "not-boring-movies": {
+  "number": 620,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "nth-highest-salary": {
+  "number": 177,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "number-of-1-bits": {
+  "number": 191,
+  "difficulty": "Easy",
+  "tags": [
+   "Divide and Conquer",
+   "Bit Manipulation"
+  ]
+ },
+ "number-of-dice-rolls-with-target-sum": {
+  "number": 1155,
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming"
+  ]
+ },
+ "number-of-islands": {
+  "number": 200,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Matrix"
+  ]
+ },
+ "number-of-laser-beams-in-a-bank": {
+  "number": 2125,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "String",
+   "Matrix"
+  ]
+ },
+ "number-of-operations-to-make-network-connected": {
+  "number": 1319,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory"
+  ]
+ },
+ "number-of-paths-with-max-score": {
+  "number": 1301,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "number-of-people-aware-of-a-secret": {
+  "number": 2327,
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming",
+   "Queue",
+   "Simulation"
+  ]
+ },
+ "number-of-provinces": {
+  "number": 547,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory"
+  ]
+ },
+ "number-of-sets-of-k-non-overlapping-line-segments": {
+  "number": 1621,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Combinatorics",
+   "Prefix Sum"
+  ]
+ },
+ "number-of-steps-to-reduce-a-number-in-binary-representation-to-one": {
+  "number": 1404,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Bit Manipulation",
+   "Simulation"
+  ]
+ },
+ "number-of-strings-that-appear-as-substrings-in-word": {
+  "number": 1967,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String"
+  ]
+ },
+ "number-of-substrings-containing-all-three-characters": {
+  "number": 1358,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "number-of-substrings-with-only-1s": {
+  "number": 1513,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String"
+  ]
+ },
+ "number-of-unique-subjects-taught-by-each-teacher": {
+  "number": 2356,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "number-of-unique-xor-triplets-i": {
+  "number": 3513,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Bit Manipulation"
+  ]
+ },
+ "number-of-unique-xor-triplets-ii": {
+  "number": 3514,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Bit Manipulation",
+   "Enumeration"
+  ]
+ },
+ "number-of-ways-to-assign-edge-weights-i": {
+  "number": 3558,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Tree",
+   "Depth-First Search"
+  ]
+ },
+ "number-of-ways-to-assign-edge-weights-ii": {
+  "number": 3559,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Tree",
+   "Depth-First Search"
+  ]
+ },
+ "number-of-ways-to-divide-a-long-corridor": {
+  "number": 2147,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "number-of-ways-to-paint-n-3-grid": {
+  "number": 1411,
+  "difficulty": "Hard",
+  "tags": [
+   "Dynamic Programming",
+   "Graph Coloring"
+  ]
+ },
+ "number-of-zigzag-arrays-i": {
+  "number": 3699,
+  "difficulty": "Hard",
+  "tags": [
+   "Dynamic Programming",
+   "Prefix Sum"
+  ]
+ },
+ "number-of-zigzag-arrays-ii": {
+  "number": 3700,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Dynamic Programming"
+  ]
+ },
+ "ones-and-zeroes": {
+  "number": 474,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming",
+   "Knapsack Problem",
+   "0-1 Knapsack"
+  ]
+ },
+ "online-stock-span": {
+  "number": 901,
+  "difficulty": "Medium",
+  "tags": [
+   "Stack",
+   "Design",
+   "Monotonic Stack",
+   "Data Stream"
+  ]
+ },
+ "operations-on-tree": {
+  "number": 1993,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Design"
+  ]
+ },
+ "pacific-atlantic-water-flow": {
+  "number": 417,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Matrix"
+  ]
+ },
+ "palindrome-linked-list": {
+  "number": 234,
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Two Pointers",
+   "Stack",
+   "Recursion"
+  ]
+ },
+ "palindrome-number": {
+  "number": 9,
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ "palindrome-partitioning": {
+  "number": 131,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Backtracking"
+  ]
+ },
+ "palindromic-substrings": {
+  "number": 647,
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ "partition-array-according-to-given-pivot": {
+  "number": 2161,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Simulation"
+  ]
+ },
+ "partition-equal-subset-sum": {
+  "number": 416,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Knapsack Problem",
+   "0-1 Knapsack"
+  ]
+ },
+ "partition-labels": {
+  "number": 763,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Two Pointers",
+   "String",
+   "Greedy"
+  ]
+ },
+ "partitioning-into-minimum-number-of-deci-binary-numbers": {
+  "number": 1689,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Greedy"
+  ]
+ },
+ "pascals-triangle": {
+  "number": 118,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "pascals-triangle-ii": {
+  "number": 119,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "path-existence-queries-in-a-graph-i": {
+  "number": 3532,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Binary Search",
+   "Union-Find",
+   "Graph Theory"
+  ]
+ },
+ "path-existence-queries-in-a-graph-ii": {
+  "number": 3534,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Dynamic Programming",
+   "Greedy",
+   "Bit Manipulation",
+   "Graph Theory",
+   "Sorting"
+  ]
+ },
+ "path-sum": {
+  "number": 112,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "percentage-of-users-attended-a-contest": {
+  "number": 1633,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "permutation-in-string": {
+  "number": 567,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Two Pointers",
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "permutation-sequence": {
+  "number": 60,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Recursion"
+  ]
+ },
+ "permutations": {
+  "number": 46,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
+ },
+ "plus-one": {
+  "number": 66,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ "populating-next-right-pointers-in-each-node": {
+  "number": 116,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "power-grid-maintenance": {
+  "number": 3607,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory",
+   "Heap (Priority Queue)",
+   "Ordered Set"
+  ]
+ },
+ "powx-n": {
+  "number": 50,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Recursion"
+  ]
+ },
+ "predict-the-winner": {
+  "number": 486,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Recursion",
+   "Minimax",
+   "Game Theory",
+   "Zero-Sum Game"
+  ]
+ },
+ "prime-number-of-set-bits-in-binary-representation": {
+  "number": 762,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Bit Manipulation",
+   "Primality Test"
+  ]
+ },
+ "process-string-with-special-operations-i": {
+  "number": 3612,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Simulation"
+  ]
+ },
+ "product-of-array-except-self": {
+  "number": 238,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "product-of-the-last-k-numbers": {
+  "number": 1352,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Design",
+   "Data Stream",
+   "Prefix Sum"
+  ]
+ },
+ "product-sales-analysis-i": {
+  "number": 1068,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "product-sales-analysis-iii": {
+  "number": 1070,
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
+ },
+ "project-employees-i": {
+  "number": 1075,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "queries-quality-and-percentage": {
+  "number": 1211,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "queue-reconstruction-by-height": {
+  "number": 406,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Sorting"
+  ]
+ },
+ "range-sum-query-immutable": {
+  "number": 303,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Design",
+   "Prefix Sum"
+  ]
+ },
+ "range-sum-query-mutable": {
+  "number": 307,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Design",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Sqrt Decomposition"
+  ]
+ },
+ "rank-transform-of-an-array": {
+  "number": 1331,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ "ransom-note": {
+  "number": 383,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Counting"
+  ]
+ },
+ "rectangle-overlap": {
+  "number": 836,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Geometry"
+  ]
+ },
+ "recyclable-and-low-fat-products": {
+  "number": 1757,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "regular-expression-matching": {
+  "number": 10,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Recursion"
+  ]
+ },
+ "remove-covered-intervals": {
+  "number": 1288,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting"
+  ]
+ },
+ "remove-duplicate-letters": {
+  "number": 316,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ "remove-duplicates-from-sorted-array": {
+  "number": 26,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ "remove-duplicates-from-sorted-array-ii": {
+  "number": 80,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ "remove-duplicates-from-sorted-list": {
+  "number": 83,
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List"
+  ]
+ },
+ "remove-element": {
+  "number": 27,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ "remove-invalid-parentheses": {
+  "number": 301,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Backtracking",
+   "Breadth-First Search"
+  ]
+ },
+ "remove-k-digits": {
+  "number": 402,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ "remove-methods-from-project": {
+  "number": 3310,
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory"
+  ]
+ },
+ "remove-nth-node-from-end-of-list": {
+  "number": 19,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
+ },
+ "remove-outermost-parentheses": {
+  "number": 1021,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
+ },
+ "removing-minimum-and-maximum-from-array": {
+  "number": 2091,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "reorder-list": {
+  "number": 143,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers",
+   "Stack",
+   "Recursion"
+  ]
+ },
+ "repeated-string-match": {
+  "number": 686,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "String Matching",
+   "Z Algorithm",
+   "Knuth–Morris–Pratt Algorithm",
+   "Boyer–Moore String-Search Algorithm"
+  ]
+ },
+ "replace-employee-id-with-the-unique-identifier": {
+  "number": 1378,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "return-length-of-arguments-passed": {
+  "number": 2703,
+  "difficulty": "Easy",
+  "tags": []
+ },
+ "reverse-bits": {
+  "number": 190,
+  "difficulty": "Easy",
+  "tags": [
+   "Divide and Conquer",
+   "Bit Manipulation"
+  ]
+ },
+ "reverse-degree-of-a-string": {
+  "number": 3498,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Simulation"
+  ]
+ },
+ "reverse-integer": {
+  "number": 7,
+  "difficulty": "Medium",
+  "tags": [
+   "Math"
+  ]
+ },
+ "reverse-linked-list": {
+  "number": 206,
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
+ },
+ "reverse-nodes-in-k-group": {
+  "number": 25,
+  "difficulty": "Hard",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
+ },
+ "reverse-pairs": {
+  "number": 493,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Merge Sort",
+   "Ordered Set",
+   "Treap"
+  ]
+ },
+ "reverse-substrings-between-each-pair-of-parentheses": {
+  "number": 1190,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
+ },
+ "rising-temperature": {
+  "number": 197,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "robot-collisions": {
+  "number": 2751,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Stack",
+   "Sorting",
+   "Simulation"
+  ]
+ },
+ "robot-return-to-origin": {
+  "number": 657,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Simulation"
+  ]
+ },
+ "roman-to-integer": {
+  "number": 13,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "String"
+  ]
+ },
+ "rotate-array": {
+  "number": 189,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Two Pointers"
+  ]
+ },
+ "rotate-function": {
+  "number": 396,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming"
+  ]
+ },
+ "rotate-image": {
+  "number": 48,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Matrix"
+  ]
+ },
+ "rotate-list": {
+  "number": 61,
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
+ },
+ "rotate-string": {
+  "number": 796,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "String Matching"
+  ]
+ },
+ "rotated-digits": {
+  "number": 788,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Dynamic Programming"
+  ]
+ },
+ "rotating-the-box": {
+  "number": 1861,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Matrix"
+  ]
+ },
+ "rotting-oranges": {
+  "number": 994,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Breadth-First Search",
+   "Matrix"
+  ]
+ },
+ "same-tree": {
+  "number": 100,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "search-a-2d-matrix": {
+  "number": 74,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix"
+  ]
+ },
+ "search-in-a-binary-search-tree": {
+  "number": 700,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ "search-in-rotated-sorted-array": {
+  "number": 33,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "search-in-rotated-sorted-array-ii": {
+  "number": 81,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "search-insert-position": {
+  "number": 35,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "separate-squares-i": {
+  "number": 3453,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "separate-squares-ii": {
+  "number": 3454,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Segment Tree",
+   "Sweep Line"
+  ]
+ },
+ "separate-the-digits-in-an-array": {
+  "number": 2553,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ "sequential-digits": {
+  "number": 1291,
+  "difficulty": "Medium",
+  "tags": [
+   "Enumeration"
+  ]
+ },
+ "set-matrix-zeroes": {
+  "number": 73,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Matrix"
+  ]
+ },
+ "shift-2d-grid": {
+  "number": 1260,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ "shifting-letters-ii": {
+  "number": 2381,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Prefix Sum"
+  ]
+ },
+ "shortest-and-lexicographically-smallest-beautiful-string": {
+  "number": 2904,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Sliding Window"
+  ]
+ },
+ "shortest-distance-to-target-string-in-a-circular-array": {
+  "number": 2515,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String"
+  ]
+ },
+ "shuffle-the-array": {
+  "number": 1470,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "simple-bank-system": {
+  "number": 2043,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Design",
+   "Simulation"
+  ]
+ },
+ "simplify-path": {
+  "number": 71,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack"
+  ]
+ },
+ "single-element-in-a-sorted-array": {
+  "number": 540,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ "sliding-window-maximum": {
+  "number": 239,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Queue",
+   "Sliding Window",
+   "Heap (Priority Queue)",
+   "Monotonic Queue",
+   "Range Minimum/Maximum Query"
+  ]
+ },
+ "smallest-divisible-digit-product-i": {
+  "number": 3345,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Enumeration"
+  ]
+ },
+ "smallest-divisible-digit-product-ii": {
+  "number": 3348,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "String",
+   "Backtracking",
+   "Greedy",
+   "Number Theory"
+  ]
+ },
+ "smallest-missing-integer-greater-than-sequential-prefix-sum": {
+  "number": 2996,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ "smallest-missing-multiple-of-k": {
+  "number": 3718,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ "smallest-missing-non-negative-integer-after-operations": {
+  "number": 2598,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Greedy"
+  ]
+ },
+ "smallest-number-with-all-set-bits": {
+  "number": 3370,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Bit Manipulation"
+  ]
+ },
+ "smallest-palindromic-rearrangement-i": {
+  "number": 3517,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Sorting",
+   "Counting Sort"
+  ]
+ },
+ "smallest-palindromic-rearrangement-ii": {
+  "number": 3518,
+  "difficulty": "Hard",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "String",
+   "Combinatorics",
+   "Counting"
+  ]
+ },
+ "smallest-stable-index-i": {
+  "number": 3903,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "smallest-stable-index-ii": {
+  "number": 3904,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "smallest-subsequence-of-distinct-characters": {
+  "number": 1081,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ "smallest-subtree-with-all-the-deepest-nodes": {
+  "number": 865,
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree",
+   "Binary Lifting",
+   "Lowest Common Ancestor",
+   "DP on Trees"
+  ]
+ },
+ "sort-colors": {
+  "number": 75,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting",
+   "Quicksort",
+   "Bubble Sort"
+  ]
+ },
+ "sort-integers-by-the-number-of-1-bits": {
+  "number": 1356,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Bit Manipulation",
+   "Sorting",
+   "Counting"
+  ]
+ },
+ "sorted-gcd-pair-queries": {
+  "number": 3312,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Binary Search",
+   "Combinatorics",
+   "Counting",
+   "Number Theory",
+   "Prefix Sum",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor"
+  ]
+ },
+ "special-binary-string": {
+  "number": 761,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Divide and Conquer",
+   "Sorting"
+  ]
+ },
+ "special-positions-in-a-binary-matrix": {
+  "number": 1582,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Matrix"
+  ]
+ },
+ "spiral-matrix": {
+  "number": 54,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ "sqrtx": {
+  "number": 69,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Binary Search",
+   "Newton's Method"
+  ]
+ },
+ "stone-game": {
+  "number": 877,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Game Theory",
+   "Zero-Sum Game"
+  ]
+ },
+ "stone-game-ii": {
+  "number": 1140,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Prefix Sum",
+   "Game Theory",
+   "Zero-Sum Game"
+  ]
+ },
+ "stone-game-iii": {
+  "number": 1406,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Game Theory",
+   "Zero-Sum Game"
+  ]
+ },
+ "stone-game-iv": {
+  "number": 1510,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Game Theory",
+   "Nim Game",
+   "Sprague–Grundy Theorem",
+   "Zero-Sum Game"
+  ]
+ },
+ "stone-game-ix": {
+  "number": 2029,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Greedy",
+   "Minimax",
+   "Counting",
+   "Game Theory",
+   "Nim Game",
+   "Zero-Sum Game"
+  ]
+ },
+ "stone-game-v": {
+  "number": 1563,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Game Theory"
+  ]
+ },
+ "stone-game-vii": {
+  "number": 1690,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Game Theory",
+   "Zero-Sum Game"
+  ]
+ },
+ "stone-game-viii": {
+  "number": 1872,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Minimax",
+   "Prefix Sum",
+   "Game Theory",
+   "Zero-Sum Game"
+  ]
+ },
+ "string-compression": {
+  "number": 443,
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ "string-to-integer-atoi": {
+  "number": 8,
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
+ },
+ "students-and-examinations": {
+  "number": 1280,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "subarray-product-less-than-k": {
+  "number": 713,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ "subarray-sum-equals-k": {
+  "number": 560,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Prefix Sum"
+  ]
+ },
+ "subarrays-distinct-element-sum-of-squares-i": {
+  "number": 2913,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Binary Indexed Tree",
+   "Segment Tree"
+  ]
+ },
+ "subsets": {
+  "number": 78,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking",
+   "Bit Manipulation"
+  ]
+ },
+ "subsets-ii": {
+  "number": 90,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking",
+   "Bit Manipulation"
+  ]
+ },
+ "subtree-of-another-tree": {
+  "number": 572,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "String Matching",
+   "Binary Tree",
+   "Hash Function"
+  ]
+ },
+ "successful-pairs-of-spells-and-potions": {
+  "number": 2300,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
+ },
+ "sudoku-solver": {
+  "number": 37,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Backtracking",
+   "Matrix",
+   "Algorithm X",
+   "Dancing Links"
+  ]
+ },
+ "sum-game": {
+  "number": 1927,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String",
+   "Greedy",
+   "Game Theory"
+  ]
+ },
+ "sum-of-distances": {
+  "number": 2615,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Prefix Sum"
+  ]
+ },
+ "sum-of-gcd-of-formed-pairs": {
+  "number": 3867,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Two Pointers",
+   "Sorting",
+   "Simulation",
+   "Number Theory"
+  ]
+ },
+ "sum-of-root-to-leaf-binary-numbers": {
+  "number": 1022,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "sum-of-squares-of-special-elements": {
+  "number": 2778,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Enumeration"
+  ]
+ },
+ "sum-of-two-integers": {
+  "number": 371,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Bit Manipulation"
+  ]
+ },
+ "summary-ranges": {
+  "number": 228,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "swim-in-rising-water": {
+  "number": 778,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Minimax",
+   "Heap (Priority Queue)",
+   "Matrix",
+   "Dijkstra's Algorithm"
+  ]
+ },
+ "symmetric-tree": {
+  "number": 101,
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ "taking-maximum-energy-from-the-mystic-dungeon": {
+  "number": 3147,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Prefix Sum"
+  ]
+ },
+ "target-sum": {
+  "number": 494,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Backtracking",
+   "Knapsack Problem",
+   "0-1 Knapsack"
+  ]
+ },
+ "the-k-th-lexicographical-string-of-all-happy-strings-of-length-n": {
+  "number": 1415,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Backtracking"
+  ]
+ },
+ "three-consecutive-odds": {
+  "number": 1550,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "total-waviness-of-numbers-in-range-i": {
+  "number": 3751,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Enumeration"
+  ]
+ },
+ "total-waviness-of-numbers-in-range-ii": {
+  "number": 3753,
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Dynamic Programming"
+  ]
+ },
+ "transformed-array": {
+  "number": 3379,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ "trapping-rain-water": {
+  "number": 42,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Dynamic Programming",
+   "Stack",
+   "Monotonic Stack"
+  ]
+ },
+ "trapping-rain-water-ii": {
+  "number": 407,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Breadth-First Search",
+   "Heap (Priority Queue)",
+   "Matrix"
+  ]
+ },
+ "triangle": {
+  "number": 120,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "trionic-array-i": {
+  "number": 3637,
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ "trionic-array-ii": {
+  "number": 3640,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ "two-furthest-houses-with-different-colors": {
+  "number": 2078,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ "two-sum": {
+  "number": 1,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ "two-sum-ii-input-array-is-sorted": {
+  "number": 167,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search"
+  ]
+ },
+ "two-sum-iv-input-is-a-bst": {
+  "number": 653,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Two Pointers",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ "uncrossed-lines": {
+  "number": 1035,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Longest Common Subsequence"
+  ]
+ },
+ "unique-3-digit-even-numbers": {
+  "number": 3483,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Recursion",
+   "Enumeration"
+  ]
+ },
+ "unique-paths": {
+  "number": 62,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Combinatorics"
+  ]
+ },
+ "unique-paths-ii": {
+  "number": 63,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ "user-activity-for-the-past-30-days-i": {
+  "number": 1141,
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
+ },
+ "valid-anagram": {
+  "number": 242,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ "valid-palindrome": {
+  "number": 125,
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ "valid-parentheses": {
+  "number": 20,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
+ },
+ "valid-parenthesis-string": {
+  "number": 678,
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Stack",
+   "Greedy",
+   "Bracket Sequences"
+  ]
+ },
+ "validate-binary-search-tree": {
+  "number": 98,
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ "vertical-order-traversal-of-a-binary-tree": {
+  "number": 987,
+  "difficulty": "Hard",
+  "tags": [
+   "Hash Table",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Sorting",
+   "Binary Tree"
+  ]
+ },
+ "vowel-consonant-score": {
+  "number": 3813,
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Simulation"
+  ]
+ },
+ "walking-robot-simulation": {
+  "number": 874,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Simulation"
+  ]
+ },
+ "walking-robot-simulation-ii": {
+  "number": 2069,
+  "difficulty": "Medium",
+  "tags": [
+   "Design",
+   "Simulation"
+  ]
+ },
+ "water-bottles": {
+  "number": 1518,
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Simulation"
+  ]
+ },
+ "water-bottles-ii": {
+  "number": 3100,
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Simulation"
+  ]
+ },
+ "weighted-word-mapping": {
+  "number": 3838,
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Simulation"
+  ]
+ },
+ "wiggle-sort-ii": {
+  "number": 324,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Greedy",
+   "Sorting",
+   "Quickselect"
+  ]
+ },
+ "wildcard-matching": {
+  "number": 44,
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Greedy",
+   "Recursion"
+  ]
+ },
+ "word-break": {
+  "number": 139,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Dynamic Programming",
+   "Trie",
+   "Memoization",
+   "Brute-Force Search"
+  ]
+ },
+ "word-break-ii": {
+  "number": 140,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Dynamic Programming",
+   "Backtracking",
+   "Trie",
+   "Memoization"
+  ]
+ },
+ "word-pattern": {
+  "number": 290,
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
+ },
+ "word-search": {
+  "number": 79,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Backtracking",
+   "Depth-First Search",
+   "Matrix"
+  ]
+ },
+ "word-search-ii": {
+  "number": 212,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Backtracking",
+   "Trie",
+   "Matrix"
+  ]
+ },
+ "words-within-two-edits-of-dictionary": {
+  "number": 2452,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Trie"
+  ]
+ },
+ "xor-after-range-multiplication-queries-i": {
+  "number": 3653,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Simulation",
+   "Prefix Sum"
+  ]
+ },
+ "xor-after-range-multiplication-queries-ii": {
+  "number": 3655,
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Prefix Sum"
+  ]
+ },
+ "zero-array-transformation-i": {
+  "number": 3355,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ "zero-array-transformation-ii": {
+  "number": 3356,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Prefix Sum"
+  ]
+ },
+ "zero-array-transformation-iii": {
+  "number": 3362,
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Prefix Sum"
+  ]
+ },
+ "zigzag-conversion": {
+  "number": 6,
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
+ }
+}

@@ -1,211 +1,87 @@
 'use client';
+import Link from 'next/link';
+import { useMemo } from 'react';
+import { useIndex } from '@/lib/data';
+import { streak, useSave } from '@/lib/store';
+import { buildQueue, isMastered, today } from '@/lib/srs.js';
 
-import React, { useState, useEffect, useCallback } from 'react';
-import { Problem, FilterOptions, RevisionStats } from '@/types';
-import { Navbar } from '@/components/Navbar';
-import { StatsBanner } from '@/components/StatsBanner';
-import { FilterBar } from '@/components/FilterBar';
-import { ContinuousFeedView } from '@/components/ContinuousFeedView';
-import { SplitFocusView } from '@/components/SplitFocusView';
-import { FlashcardView } from '@/components/FlashcardView';
-import { AISettingsModal } from '@/components/AISettingsModal';
+export default function Today() {
+  const { data, error } = useIndex();
+  const save = useSave();
 
-export default function Home() {
-  const [viewMode, setViewMode] = useState<'feed' | 'split' | 'flashcard'>('feed');
-  const [problems, setProblems] = useState<Problem[]>([]);
-  const [total, setTotal] = useState(0);
-  const [page, setPage] = useState(1);
-  const [hasMore, setHasMore] = useState(true);
-  const [isLoading, setIsLoading] = useState(true);
-  const [isLoadingMore, setIsLoadingMore] = useState(false);
+  const s = useMemo(() => {
+    if (!data || !save) return null;
+    const day = today();
+    const done = save.log[day] ?? { reviewed: 0, new: 0 };
+    const q = buildQueue(data.problems, save.progress, { newPerDay: save.settings.newPerDay, newDoneToday: done.new }, day);
+    const cards = Object.values(save.progress);
+    return {
+      due: q.due.length,
+      fresh: q.fresh.length,
+      newLeft: q.newLeft,
+      doneToday: done.reviewed,
+      started: cards.length,
+      mastered: cards.filter(isMastered).length,
+      total: data.problems.length,
+      streak: streak(save.log),
+    };
+  }, [data, save]);
 
-  // Filters
-  const [filters, setFilters] = useState<FilterOptions>({
-    search: '',
-    topic: 'all',
-    pattern: 'all',
-    difficulty: 'all',
-    platform: 'all',
-    status: 'all',
-  });
+  if (error) return <p className="error" role="alert">{error}</p>;
+  if (!s) return <p className="muted pad">Loading…</p>;
 
-  const [topics, setTopics] = useState<{ name: string; count: number }[]>([]);
-  const [patterns, setPatterns] = useState<{ name: string; count: number }[]>([]);
-  const [stats, setStats] = useState<RevisionStats | null>(null);
-  const [isSettingsOpen, setIsSettingsOpen] = useState(false);
-
-  // Fetch Filter metadata & Stats
-  const loadMetadata = async () => {
-    try {
-      const [filterRes, statRes] = await Promise.all([
-        fetch('/api/filters'),
-        fetch('/api/stats'),
-      ]);
-      if (filterRes.ok) {
-        const data = await filterRes.json();
-        setTopics(data.topics || []);
-        setPatterns(data.patterns || []);
-      }
-      if (statRes.ok) {
-        const data = await statRes.json();
-        setStats(data);
-      }
-    } catch (e) {
-      console.error('Failed to load initial metadata:', e);
-    }
-  };
-
-  useEffect(() => {
-    loadMetadata();
-  }, []);
-
-  // Fetch problems when filters change or page resets
-  const fetchProblems = useCallback(async (currentFilters: FilterOptions, pageNum: number, append = false) => {
-    if (append) {
-      setIsLoadingMore(true);
-    } else {
-      setIsLoading(true);
-    }
-
-    try {
-      const params = new URLSearchParams();
-      if (currentFilters.search) params.append('search', currentFilters.search);
-      if (currentFilters.topic && currentFilters.topic !== 'all') params.append('topic', currentFilters.topic);
-      if (currentFilters.pattern && currentFilters.pattern !== 'all') params.append('pattern', currentFilters.pattern);
-      if (currentFilters.difficulty && currentFilters.difficulty !== 'all') params.append('difficulty', currentFilters.difficulty);
-      if (currentFilters.platform && currentFilters.platform !== 'all') params.append('platform', currentFilters.platform);
-      if (currentFilters.status && currentFilters.status !== 'all') params.append('status', currentFilters.status);
-
-      const limit = viewMode === 'split' || viewMode === 'flashcard' ? 100 : 25;
-      params.append('page', String(pageNum));
-      params.append('limit', String(limit));
-
-      const res = await fetch(`/api/problems?${params.toString()}`);
-      if (res.ok) {
-        const data = await res.json();
-        const incoming: Problem[] = data.problems || [];
-        setTotal(data.total || 0);
-        setHasMore(pageNum < (data.totalPages || 1));
-
-        if (append) {
-          setProblems(prev => [...prev, ...incoming]);
-        } else {
-          setProblems(incoming);
-        }
-      }
-    } catch (e) {
-      console.error('Failed to load problems:', e);
-    } finally {
-      setIsLoading(false);
-      setIsLoadingMore(false);
-    }
-  }, [viewMode]);
-
-  // Trigger problem fetch whenever filters change
-  useEffect(() => {
-    setPage(1);
-    fetchProblems(filters, 1, false);
-  }, [filters, fetchProblems]);
-
-  const handleLoadMore = () => {
-    if (!hasMore || isLoadingMore) return;
-    const nextPage = page + 1;
-    setPage(nextPage);
-    fetchProblems(filters, nextPage, true);
-  };
-
-  const handleUpdateProblem = (updated: Problem) => {
-    setProblems(prev =>
-      prev.map(p => (p.id === updated.id ? { ...p, ...updated } : p))
-    );
-    // Refresh stats in background
-    fetch('/api/stats')
-      .then(res => res.json())
-      .then(data => setStats(data))
-      .catch(() => {});
-  };
+  const todo = s.due + s.fresh;
+  const firstVisit = s.started === 0;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#090d16] text-slate-100">
-      {/* Navigation Bar */}
-      <Navbar
-        viewMode={viewMode}
-        onChangeViewMode={setViewMode}
-        onOpenSettings={() => setIsSettingsOpen(true)}
-        masteredCount={stats?.mastered || 0}
-        totalCount={stats?.total || 632}
-      />
-
-      {/* Main Container */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
-        {/* Revision Stats Banner */}
-        <StatsBanner
-          stats={stats}
-          activeStatusFilter={filters.status}
-          onSelectStatus={(status) => setFilters({ ...filters, status })}
-          onSelectDifficulty={(diff) => setFilters({ ...filters, difficulty: diff })}
-        />
-
-        {/* Filter Bar (Topic, Pattern, Platform, Search) */}
-        <FilterBar
-          filters={filters}
-          topics={topics}
-          patterns={patterns}
-          onFilterChange={setFilters}
-          totalFilteredCount={total}
-        />
-
-        {/* Active Study View */}
-        {viewMode === 'feed' && (
-          <ContinuousFeedView
-            problems={problems}
-            total={total}
-            isLoading={isLoading}
-            isLoadingMore={isLoadingMore}
-            hasMore={hasMore}
-            onLoadMore={handleLoadMore}
-            onUpdateProblem={handleUpdateProblem}
-            onOpenSettings={() => setIsSettingsOpen(true)}
-          />
+    <div className="today">
+      <section className="hero-card">
+        <p className="eyebrow">{new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+        {todo > 0 ? (
+          <>
+            <h1>{todo} {todo === 1 ? 'problem' : 'problems'} to revise</h1>
+            <p className="muted">
+              {s.due > 0 && <>{s.due} due for review</>}
+              {s.due > 0 && s.fresh > 0 && ' · '}
+              {s.fresh > 0 && <>{s.fresh} new</>}
+              {s.doneToday > 0 && <> · {s.doneToday} done today</>}
+            </p>
+            <Link href="/review/" className="btn btn-big">{s.doneToday > 0 ? 'Continue' : 'Start'}</Link>
+          </>
+        ) : (
+          <>
+            <h1>All done for today</h1>
+            <p className="muted">
+              You revised {s.doneToday} {s.doneToday === 1 ? 'problem' : 'problems'}. The next ones are scheduled for the coming days.
+            </p>
+            <Link href="/problems/" className="btn btn-ghost">Browse problems</Link>
+          </>
         )}
+      </section>
 
-        {viewMode === 'split' && (
-          <SplitFocusView
-            problems={problems}
-            onUpdateProblem={handleUpdateProblem}
-            onOpenSettings={() => setIsSettingsOpen(true)}
-          />
-        )}
+      {firstVisit && (
+        <section className="block how">
+          <h2>How this works</h2>
+          <ol>
+            <li>Read the problem and try to recall the approach before you look. Use hints if you are stuck.</li>
+            <li>Show the answer: the key idea, the steps and your own code.</li>
+            <li>Rate how well you remembered it. Problems you forget come back tomorrow; ones you know come back in days, then weeks.</li>
+          </ol>
+          <p className="small muted">Your progress is saved on this device. Back it up from Settings.</p>
+        </section>
+      )}
 
-        {viewMode === 'flashcard' && (
-          <FlashcardView
-            problems={problems}
-            onUpdateProblem={handleUpdateProblem}
-            onOpenSettings={() => setIsSettingsOpen(true)}
-          />
-        )}
-      </main>
-
-      {/* AI & Database Settings Modal */}
-      <AISettingsModal
-        isOpen={isSettingsOpen}
-        onClose={() => setIsSettingsOpen(false)}
-      />
-
-      {/* Footer */}
-      <footer className="border-t border-slate-900 py-6 text-center text-xs text-slate-500">
-        <p>
-          Competitive Programming AI Revision Hub • Built with Next.js, Mongoose, Gemini & Groq •{' '}
-          <a
-            href="https://github.com/AdityaPandey-DEV/CP-Progress-Sync"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-slate-400 hover:text-white underline"
-          >
-            AdityaPandey-DEV/CP-Progress-Sync
-          </a>
-        </p>
-      </footer>
+      <section aria-label="Progress" className="stat-grid">
+        <div><strong>{s.streak}</strong><span>day streak</span></div>
+        <div><strong>{s.started}</strong><span>of {s.total} started</span></div>
+        <div><strong>{s.mastered}</strong><span>remembered for 3+ weeks</span></div>
+        <div><strong>{s.newLeft}</strong><span>not started yet</span></div>
+      </section>
+      <div className="progress" role="img" aria-label={`${s.mastered} mastered, ${s.started - s.mastered} learning, ${s.total - s.started} not started`}>
+        <span className="p-mastered" style={{ flex: s.mastered }} />
+        <span className="p-learning" style={{ flex: s.started - s.mastered }} />
+        <span className="p-new" style={{ flex: s.total - s.started }} />
+      </div>
     </div>
   );
 }

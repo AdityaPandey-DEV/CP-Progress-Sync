@@ -1,31 +1,34 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
+import { Nav } from '@/components/Nav';
+import { ServiceWorker } from '@/components/ServiceWorker';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Competitive Programming — AI Revision Hub & Code Archive',
-  description: 'Continuous revision feed with AI-powered intuition, step-by-step algorithms, complexities, hints, and pitfalls for 600+ LeetCode & Codeforces problems.',
-  keywords: [
-    'Competitive Programming',
-    'LeetCode Solutions',
-    'Codeforces Solutions',
-    'AI Explanation',
-    'Groq',
-    'Gemini Flash',
-    'Algorithm Revision',
-    'Data Structures',
-  ],
-  authors: [{ name: 'Aditya Pandey' }],
+  title: 'CP Revision · Aditya Pandey',
+  description: 'Spaced-repetition revision for my 630+ solved LeetCode and Codeforces problems. Works offline.',
+  manifest: '/manifest.webmanifest',
+  appleWebApp: { capable: true, title: 'CP Revision', statusBarStyle: 'default' },
+  icons: { icon: '/icons/icon-192.png', apple: '/icons/apple-touch-icon.png' },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#0f0f12' },
+  ],
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
-      <body className="min-h-screen bg-[#090d16] text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
-        {children}
+    <html lang="en">
+      <body>
+        <a className="skip" href="#main">Skip to content</a>
+        <Nav />
+        <main id="main" className="wrap">{children}</main>
+        <ServiceWorker />
       </body>
     </html>
   );
