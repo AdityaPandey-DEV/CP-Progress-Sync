@@ -18,7 +18,7 @@ const walk = (dir) => {
 walk(OUT);
 
 const shell = files
-  .filter((f) => !f.startsWith('/data/p/') && !f.endsWith('.txt') && f !== '/sw.js' && !f.endsWith('.map'))
+  .filter((f) => !f.startsWith('/data/p/') && !f.endsWith('.txt') && f !== '/sw.js' && !f.endsWith('.map') && !/^\/(404|_not-found)/.test(f))
   .map((f) => f.replace(/index\.html$/, ''));
 
 const hash = crypto.createHash('sha1');
@@ -34,7 +34,8 @@ const DATA = 'cp-data';
 const FILES = ${JSON.stringify(shell)};
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES)));
+  // Cache files one by one so a single missing file cannot block installing the app.
+  e.waitUntil(caches.open(SHELL).then((c) => Promise.allSettled(FILES.map((f) => c.add(f)))));
 });
 
 self.addEventListener('activate', (e) => {
